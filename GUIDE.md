@@ -164,7 +164,7 @@ AI isn't safe because it's smart. It's safe because there's always a way back.
 
 **Do it yourself.** Add The Backup You'll Never Think About next, so a restore point gets made every night without you. It's free at https://ekaistone.com/training
 
-**With me.** On a $750 Strategy Call we spend 60 minutes on which jobs in your business are safe to hand to agents first, and in what order. https://ekaistone.com/strategy-session
+**With me.** On a $750 Strategy Session we spend 60 minutes on which jobs in your business are safe to hand to agents first, and in what order. https://ekaistone.com/strategy-session
 
 **Done for you.** If you're not ready to hand over the big stuff yourself, a Seven Star Build merges your whole revenue system and I set up the safety rules by hand. From $15,000. It starts with the $150 Discovery Call. https://ekaistone.com/discovery-call
 
